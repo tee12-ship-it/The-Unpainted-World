@@ -49,7 +49,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +63,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 350
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -84,10 +84,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -141,12 +141,12 @@ TextureImporter:
       name: Girl_Jump_Spritesheet_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 19
-        width: 296
-        height: 438
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 358
+        height: 603
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34715313}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -163,12 +163,12 @@ TextureImporter:
       name: Girl_Jump_Spritesheet_1
       rect:
         serializedVersion: 2
-        x: 390
-        y: 19
-        width: 293
-        height: 510
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 358
+        y: 0
+        width: 358
+        height: 603
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34051964}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -185,12 +185,12 @@ TextureImporter:
       name: Girl_Jump_Spritesheet_2
       rect:
         serializedVersion: 2
-        x: 744
-        y: 19
-        width: 301
-        height: 470
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 716
+        y: 0
+        width: 358
+        height: 603
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34217802}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -207,12 +207,12 @@ TextureImporter:
       name: Girl_Jump_Spritesheet_3
       rect:
         serializedVersion: 2
-        x: 1096
-        y: 19
-        width: 314
-        height: 565
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1074
+        y: 0
+        width: 358
+        height: 603
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5295744}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -229,12 +229,12 @@ TextureImporter:
       name: Girl_Jump_Spritesheet_4
       rect:
         serializedVersion: 2
-        x: 1451
-        y: 19
-        width: 320
-        height: 541
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1432
+        y: 0
+        width: 358
+        height: 603
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34217802}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -251,7 +251,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f2f1e19d5f3e2f24a92e9e8fcbe4149f
     internalID: 0
     vertices: []
     indices: 

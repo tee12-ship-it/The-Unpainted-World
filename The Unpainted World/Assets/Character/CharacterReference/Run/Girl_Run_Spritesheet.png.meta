@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 270
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +93,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -150,19 +150,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_0
       rect:
         serializedVersion: 2
-        x: 25
-        y: 19
-        width: 233
-        height: 456
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.36690086}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 34cd5da3b662dddd0800000000000000
+      spriteID: 6bab28bb805789c4483a86eaab58e363
       internalID: -2459767579483972541
       vertices: []
       indices: 
@@ -172,19 +172,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_1
       rect:
         serializedVersion: 2
-        x: 309
-        y: 19
-        width: 231
-        height: 465
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3869373}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7de9c5ef3ea4a95b0800000000000000
+      spriteID: 6ab9ad9007836eb49b40894a4cafea6f
       internalID: -5360890063345639721
       vertices: []
       indices: 
@@ -194,19 +194,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_2
       rect:
         serializedVersion: 2
-        x: 501
-        y: 132
-        width: 327
-        height: 457
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 512
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4761905}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2c5adf1cea91d1ab0800000000000000
+      spriteID: 2f9d7690392621145a0f602efd842026
       internalID: -5035840569960716862
       vertices: []
       indices: 
@@ -216,19 +216,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_3
       rect:
         serializedVersion: 2
-        x: 785
-        y: 19
-        width: 324
-        height: 440
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 768
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29221964}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 331be3984d32e0af0800000000000000
+      spriteID: 2a1f8ea6cbedb5448a507a9628f7ce66
       internalID: -428365518810992333
       vertices: []
       indices: 
@@ -238,19 +238,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_4
       rect:
         serializedVersion: 2
-        x: 1151
-        y: 19
-        width: 245
-        height: 463
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1024
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4397606}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a46ac88f18a2c0680800000000000000
+      spriteID: 3f77339b5efd2fb41b994e2aaa71e16f
       internalID: -8787602035197565366
       vertices: []
       indices: 
@@ -260,19 +260,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_5
       rect:
         serializedVersion: 2
-        x: 1437
-        y: 19
-        width: 239
-        height: 525
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1280
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48711947}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0011b9906855f0fd0800000000000000
+      spriteID: d20894fa5f1a0f54c940d0270b8b192d
       internalID: -2373584444425826048
       vertices: []
       indices: 
@@ -282,19 +282,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_6
       rect:
         serializedVersion: 2
-        x: 1720
-        y: 19
-        width: 239
-        height: 408
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1536
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29404113}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8267b16db19ecd6b0800000000000000
+      spriteID: 3c912b06e6bacc142b10a5043c91e182
       internalID: -5270081158164810200
       vertices: []
       indices: 
@@ -304,19 +304,19 @@ TextureImporter:
       name: Girl_Run_Spritesheet_7
       rect:
         serializedVersion: 2
-        x: 2005
-        y: 19
-        width: 235
-        height: 482
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1792
+        y: 0
+        width: 256
+        height: 549
+      alignment: 9
+      pivot: {x: 0.5, y: 0.42883164}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38de192e3bdc70c60800000000000000
+      spriteID: a8ba3b8161e58524fbb344d5bb419e57
       internalID: 7784416653417246083
       vertices: []
       indices: 
@@ -326,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 825a3c06fdf39df4cb3337696e13e311
     internalID: 0
     vertices: []
     indices: 
@@ -334,7 +334,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":549.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Girl_Run_Spritesheet_0: -2459767579483972541
       Girl_Run_Spritesheet_1: -5360890063345639721

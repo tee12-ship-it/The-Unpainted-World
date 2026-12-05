@@ -49,7 +49,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +63,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 420
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -84,10 +84,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -141,12 +141,12 @@ TextureImporter:
       name: Girl_Fall_Spritesheet_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 19
-        width: 345
-        height: 657
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 383
+        height: 697
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49067432}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -163,12 +163,12 @@ TextureImporter:
       name: Girl_Fall_Spritesheet_1
       rect:
         serializedVersion: 2
-        x: 797
-        y: 19
-        width: 321
-        height: 642
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 383
+        y: 0
+        width: 383
+        height: 697
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35437593}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -185,12 +185,12 @@ TextureImporter:
       name: Girl_Fall_Spritesheet_2
       rect:
         serializedVersion: 2
-        x: 884
-        y: 660
-        width: 12
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 766
+        y: 0
+        width: 383
+        height: 697
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3529412}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -207,12 +207,12 @@ TextureImporter:
       name: Girl_Fall_Spritesheet_3
       rect:
         serializedVersion: 2
-        x: 1178
-        y: 19
-        width: 324
-        height: 659
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1149
+        y: 0
+        width: 383
+        height: 697
+      alignment: 9
+      pivot: {x: 0.5, y: 0.34720233}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -225,33 +225,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Girl_Fall_Spritesheet_4
-      rect:
-        serializedVersion: 2
-        x: 402
-        y: 19
-        width: 344
-        height: 566
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc140518c36ba5a80800000000000000
-      internalID: -8477262977587723828
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 22bbaf1a9f47b7249a43eb96eecd0385
     internalID: 0
     vertices: []
     indices: 
@@ -265,7 +243,6 @@ TextureImporter:
       Girl_Fall_Spritesheet_1: 866635956642928489
       Girl_Fall_Spritesheet_2: 8444253017746011904
       Girl_Fall_Spritesheet_3: 2420354369046298637
-      Girl_Fall_Spritesheet_4: -8477262977587723828
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

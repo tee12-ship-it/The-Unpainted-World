@@ -5,6 +5,7 @@ using System;
 public sealed class PaintableObject : MonoBehaviour
 {
     [SerializeField] private Color restoredColor = new Color(0.24f, 0.78f, 0.42f);
+    [SerializeField] private Sprite restoredSprite;
     [SerializeField] private Pigment requiredPigment = Pigment.Crimson;
     [SerializeField] private RestorationCostType costType = RestorationCostType.LoseDoubleJump;
     [SerializeField] private GameObject platformToLose;
@@ -60,7 +61,15 @@ public sealed class PaintableObject : MonoBehaviour
 
         IsPreviewing = false;
         IsPainted = true;
-        spriteRenderer.color = restoredColor;
+        if (restoredSprite != null)
+        {
+            spriteRenderer.sprite = restoredSprite;
+            spriteRenderer.color = Color.white;
+        }
+        else
+        {
+            spriteRenderer.color = restoredColor;
+        }
         Restored?.Invoke();
         if (isFinalEscape)
         {

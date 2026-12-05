@@ -41,7 +41,7 @@ public static class ForgottenGardenRunLoopBuilder
         renderer.sprite = inkSprite;
         renderer.sharedMaterial = material;
         renderer.color = new Color(0.035f, 0.035f, 0.055f, 0.96f);
-        renderer.sortingOrder = 5;
+        renderer.sortingOrder = 2;
         BoxCollider2D trigger = ink.AddComponent<BoxCollider2D>();
         trigger.isTrigger = true;
         CorruptionManager manager = ink.AddComponent<CorruptionManager>();

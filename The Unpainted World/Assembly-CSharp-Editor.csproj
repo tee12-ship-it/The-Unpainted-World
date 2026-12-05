@@ -51,7 +51,9 @@
     <Compile Include="Assets\Editor\BuildRemainingStages.cs" />
     <Compile Include="Assets\Editor\ForgottenGardenRunLoopBuilder.cs" />
     <Compile Include="Assets\Editor\PrototypeSceneBuilder.cs" />
+    <Compile Include="Assets\Editor\PresentationPolishBuilder.cs" />
     <Compile Include="Assets\Editor\ForgottenGardenSecondRestorationBuilder.cs" />
+    <Compile Include="Assets\Editor\IntegrateWindmillArt.cs" />
     <Compile Include="Assets\Editor\ForgottenGardenRouteBuilder.cs" />
   </ItemGroup>
   <ItemGroup>

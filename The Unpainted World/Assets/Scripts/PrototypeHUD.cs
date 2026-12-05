@@ -18,6 +18,10 @@ public sealed class PrototypeHUD : MonoBehaviour
 
     private void OnGUI()
     {
+        Color previousColor = GUI.color;
+        GUI.color = new Color(0.11f, 0.14f, 0.18f, 0.8f);
+        GUI.DrawTexture(new Rect(0, 0, Screen.width, 153), Texture2D.whiteTexture);
+        GUI.color = previousColor;
         GUIStyle label = new GUIStyle(GUI.skin.label)
         {
             fontSize = 20,
@@ -32,7 +36,7 @@ public sealed class PrototypeHUD : MonoBehaviour
         };
 
         GUI.Label(new Rect(22, 18, 780, 34), "THE UNPAINTED WORLD  |  " + stageTitle, label);
-        GUI.Label(new Rect(22, 52, 860, 30), "Move: A/D or arrows     Jump: Space     Restore: E     Cancel: Q", label);
+        GUI.Label(new Rect(22, 52, 1120, 30), "Move: A/D or arrows     Sprint: Shift     Jump: Space     Restore: E     Cancel: Q", label);
 
         CostManager costs = CostManager.Instance;
         string jumpStatus = player != null && player.HasDoubleJump ? "DOUBLE JUMP: AVAILABLE" : "DOUBLE JUMP: SACRIFICED";

@@ -206,7 +206,7 @@ public static class BuildRemainingStages
 
     private static void CreateInk(Sprite sprite, Material material, PlayerController player)
     {
-        GameObject ink = CreateVisual("Advancing Ink", sprite, new Vector3(-14f, 1f, 0f), new Vector3(1.1f, 12f, 1f), material, new Color(0.035f, 0.035f, 0.055f, 0.96f), 5);
+        GameObject ink = CreateVisual("Advancing Ink", sprite, new Vector3(-14f, 1f, 0f), new Vector3(1.1f, 12f, 1f), material, new Color(0.035f, 0.035f, 0.055f, 0.96f), 2);
         ink.AddComponent<BoxCollider2D>().isTrigger = true;
         ink.AddComponent<CorruptionManager>().Configure(player, 75f, 0.5f, -14f);
     }

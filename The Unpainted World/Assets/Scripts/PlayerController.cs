@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public sealed class PlayerController : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 6f;
+    [SerializeField] private float sprintMultiplier = 1.5f;
     [SerializeField] private float jumpImpulse = 11f;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private float groundCheckRadius = 0.14f;
@@ -13,8 +14,16 @@ public sealed class PlayerController : MonoBehaviour
 
     private Rigidbody2D body;
     private SpriteRenderer spriteRenderer;
+    private Animator animator;
     private int jumpsUsed;
     private bool doubleJumpAvailable = true;
+    private float horizontalInput;
+    private bool sprintingInput;
+    private static readonly int MoveSpeedParameter = Animator.StringToHash("MoveSpeed");
+    private static readonly int VerticalSpeedParameter = Animator.StringToHash("VerticalSpeed");
+    private static readonly int GroundedParameter = Animator.StringToHash("Grounded");
+    private static readonly int SprintingParameter = Animator.StringToHash("Sprinting");
+    private static readonly int PaintingParameter = Animator.StringToHash("Painting");
 
     public bool HasDoubleJump => doubleJumpAvailable;
     public PaintableObject NearbyObject { get; private set; }
@@ -23,6 +32,12 @@ public sealed class PlayerController : MonoBehaviour
     {
         body = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
+        if (animator != null)
+        {
+            animator.applyRootMotion = false;
+            animator.SetBool(GroundedParameter, true);
+        }
         GameRunState.EnsureStarted();
         if (GameRunState.DoubleJumpLost) doubleJumpAvailable = false;
     }
@@ -30,12 +45,19 @@ public sealed class PlayerController : MonoBehaviour
     private void Update()
     {
         Keyboard keyboard = Keyboard.current;
-        if (keyboard == null) return;
+        if (keyboard == null)
+        {
+            horizontalInput = 0f;
+            sprintingInput = false;
+            return;
+        }
 
         float horizontal = 0f;
         if (keyboard.aKey.isPressed || keyboard.leftArrowKey.isPressed) horizontal -= 1f;
         if (keyboard.dKey.isPressed || keyboard.rightArrowKey.isPressed) horizontal += 1f;
-        body.linearVelocity = new Vector2(horizontal * moveSpeed, body.linearVelocity.y);
+        bool sprinting = horizontal != 0f && (keyboard.leftShiftKey.isPressed || keyboard.rightShiftKey.isPressed);
+        horizontalInput = horizontal;
+        sprintingInput = sprinting;
         if (spriteRenderer != null && horizontal != 0f)
             spriteRenderer.flipX = horizontal < 0f;
 
@@ -50,11 +72,26 @@ public sealed class PlayerController : MonoBehaviour
         }
 
         NearbyObject = FindNearbyObject();
+        if (animator != null)
+        {
+            animator.SetFloat(MoveSpeedParameter, Mathf.Abs(horizontal));
+            animator.SetFloat(VerticalSpeedParameter, body.linearVelocity.y);
+            animator.SetBool(GroundedParameter, grounded);
+            animator.SetBool(SprintingParameter, sprinting);
+            animator.SetBool(PaintingParameter, NearbyObject != null && NearbyObject.IsPreviewing);
+        }
         if (NearbyObject != null)
         {
             if (keyboard.eKey.wasPressedThisFrame) NearbyObject.Interact();
             if (keyboard.qKey.wasPressedThisFrame) NearbyObject.CancelPreview();
         }
+    }
+
+    private void FixedUpdate()
+    {
+        if (body == null) return;
+        float speed = moveSpeed * (sprintingInput ? sprintMultiplier : 1f);
+        body.linearVelocity = new Vector2(horizontalInput * speed, body.linearVelocity.y);
     }
 
     private PaintableObject FindNearbyObject()

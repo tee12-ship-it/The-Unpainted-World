@@ -104,23 +104,9 @@ public sealed class CorruptionManager : MonoBehaviour
 
     private void OnGUI()
     {
-        GUIStyle label = new GUIStyle(GUI.skin.label)
-        {
-            fontSize = 19,
-            normal = { textColor = Color.white }
-        };
-
         if (hasWon)
         {
-            GUIStyle winPanel = new GUIStyle(GUI.skin.box)
-            {
-                fontSize = 23,
-                alignment = TextAnchor.MiddleCenter,
-                wordWrap = true,
-                normal = { textColor = Color.white }
-            };
-            GUI.Box(new Rect(Screen.width * 0.5f - 270, Screen.height * 0.5f - 105, 540, 210), "THE UNPAINTED WORLD RESTORED\nTHE ESCAPE COST WAS PAID\nEvery win has a cost.", winPanel);
-            if (GUI.Button(new Rect(Screen.width * 0.5f - 115, Screen.height * 0.5f + 48, 230, 44), "NEW RUN"))
+            if (DrawEndCard("THE WORLD IS RESTORED", "The escape cost was paid.\nEvery win has a cost.", "START A NEW RUN"))
                 RestartRun();
             return;
         }
@@ -129,20 +115,65 @@ public sealed class CorruptionManager : MonoBehaviour
         {
             int remaining = Mathf.Max(0, Mathf.CeilToInt(secondsUntilLoss - elapsed));
             string timer = string.Format("INK REACHES YOU IN  {0:00}:{1:00}", remaining / 60, remaining % 60);
-            GUI.Box(new Rect(Screen.width - 350, 16, 328, 42), timer, label);
+            GUIStyle timerStyle = new GUIStyle(GUI.skin.box)
+            {
+                fontSize = 19,
+                fontStyle = FontStyle.Bold,
+                alignment = TextAnchor.MiddleCenter,
+                normal = { textColor = new Color(1f, 0.93f, 0.76f, 1f) }
+            };
+            GUI.Box(new Rect(Screen.width - 350, 16, 328, 42), timer, timerStyle);
             return;
         }
 
-        GUIStyle panel = new GUIStyle(GUI.skin.box)
+        if (DrawEndCard("THE CANVAS IS LOST", lossReason + "\nYour choices stay with this run.", "RESTART RUN  (R)"))
+            RestartRun();
+    }
+
+    private static bool DrawEndCard(string title, string message, string buttonText)
+    {
+        Color oldColor = GUI.color;
+        Color oldBackground = GUI.backgroundColor;
+        GUI.color = new Color(0.025f, 0.035f, 0.055f, 0.78f);
+        GUI.DrawTexture(new Rect(0, 0, Screen.width, Screen.height), Texture2D.whiteTexture);
+
+        float width = Mathf.Min(680f, Screen.width * 0.84f);
+        float height = 290f;
+        Rect panel = new Rect((Screen.width - width) * 0.5f, (Screen.height - height) * 0.5f, width, height);
+        GUI.color = new Color(0.13f, 0.105f, 0.17f, 0.98f);
+        GUI.DrawTexture(panel, Texture2D.whiteTexture);
+        GUI.color = new Color(0.88f, 0.72f, 0.43f, 1f);
+        GUI.DrawTexture(new Rect(panel.x, panel.y, panel.width, 5f), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(panel.x, panel.yMax - 5f, panel.width, 5f), Texture2D.whiteTexture);
+
+        GUI.color = Color.white;
+        GUIStyle titleStyle = new GUIStyle(GUI.skin.label)
         {
-            fontSize = 23,
+            fontSize = 31,
+            fontStyle = FontStyle.Bold,
+            alignment = TextAnchor.MiddleCenter,
+            normal = { textColor = new Color(1f, 0.85f, 0.62f, 1f) }
+        };
+        GUIStyle messageStyle = new GUIStyle(GUI.skin.label)
+        {
+            fontSize = 21,
             alignment = TextAnchor.MiddleCenter,
             wordWrap = true,
-            normal = { textColor = Color.white }
+            normal = { textColor = new Color(0.96f, 0.93f, 0.88f, 1f) }
         };
-        Rect overlay = new Rect(Screen.width * 0.5f - 260, Screen.height * 0.5f - 115, 520, 230);
-        GUI.Box(overlay, "THE CANVAS IS LOST\n" + lossReason + "\nCosts reset on restart.", panel);
-        if (GUI.Button(new Rect(overlay.x + 145, overlay.y + 166, 230, 44), "RESTART  (R)"))
-            RestartRun();
+        GUI.Label(new Rect(panel.x + 28f, panel.y + 28f, panel.width - 56f, 54f), title, titleStyle);
+        GUI.Label(new Rect(panel.x + 42f, panel.y + 90f, panel.width - 84f, 90f), message, messageStyle);
+
+        GUI.backgroundColor = new Color(0.9f, 0.72f, 0.43f, 1f);
+        GUIStyle buttonStyle = new GUIStyle(GUI.skin.button)
+        {
+            fontSize = 19,
+            fontStyle = FontStyle.Bold,
+            alignment = TextAnchor.MiddleCenter
+        };
+        bool pressed = GUI.Button(new Rect(panel.x + (panel.width - 280f) * 0.5f, panel.y + 210f, 280f, 52f), buttonText, buttonStyle);
+        GUI.backgroundColor = oldBackground;
+        GUI.color = oldColor;
+        return pressed;
     }
 }
