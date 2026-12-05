@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: c8401ff2e32757d4eb0e96767e59aec6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5170622855358640501
+    second: Ink_Spreading_Spritesheet_0
+  - first:
+      213: -7479123950349578470
+    second: Ink_Spreading_Spritesheet_1
+  - first:
+      213: -380968293659648870
+    second: Ink_Spreading_Spritesheet_2
+  - first:
+      213: -1584044019935489303
+    second: Ink_Spreading_Spritesheet_3
+  - first:
+      213: -1282044885344586541
+    second: Ink_Spreading_Spritesheet_4
+  - first:
+      213: -4084521860986600287
+    second: Ink_Spreading_Spritesheet_5
+  - first:
+      213: -7515010599315047107
+    second: Ink_Spreading_Spritesheet_6
+  - first:
+      213: 6877842837705070066
+    second: Ink_Spreading_Spritesheet_7
+  - first:
+      213: 5547217378801348832
+    second: Ink_Spreading_Spritesheet_8
+  - first:
+      213: -1172174780594669684
+    second: Ink_Spreading_Spritesheet_9
+  - first:
+      213: 6524713833568749214
+    second: Ink_Spreading_Spritesheet_10
+  - first:
+      213: 298988222479272170
+    second: Ink_Spreading_Spritesheet_11
+  - first:
+      213: -1124828633469640443
+    second: Ink_Spreading_Spritesheet_12
+  - first:
+      213: -552107918372739043
+    second: Ink_Spreading_Spritesheet_13
+  - first:
+      213: -3467434934375816335
+    second: Ink_Spreading_Spritesheet_14
+  - first:
+      213: 6241650586067020119
+    second: Ink_Spreading_Spritesheet_15
+  - first:
+      213: -1301070942088406252
+    second: Ink_Spreading_Spritesheet_16
+  - first:
+      213: 948266735359005869
+    second: Ink_Spreading_Spritesheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 4
+        width: 140
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e05de78e14e38b0800000000000000
+      internalID: -5170622855358640501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 8
+        width: 181
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f0c4ca460d43890800000000000000
+      internalID: -7479123950349578470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 46
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cdab9fa5786baf0800000000000000
+      internalID: -380968293659648870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 4
+        width: 161
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2d9234b58540ae0800000000000000
+      internalID: -1584044019935489303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 40
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4fde628f2453ee0800000000000000
+      internalID: -1282044885344586541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 3
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a48396120dd057c0800000000000000
+      internalID: -4084521860986600287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 3
+        width: 204
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3df7881da155b790800000000000000
+      internalID: -7515010599315047107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 3
+        width: 60
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5106ade91037f50800000000000000
+      internalID: 6877842837705070066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 3
+        width: 248
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0f35bc0dcabfc40800000000000000
+      internalID: 5547217378801348832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 3
+        width: 249
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87bbfb5f399bbfe0800000000000000
+      internalID: -1172174780594669684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 10
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9641f689a07c8a50800000000000000
+      internalID: 6524713833568749214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 3
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae807e84438362400800000000000000
+      internalID: 298988222479272170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 17
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501aad4415ec360f0800000000000000
+      internalID: -1124828633469640443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 3
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1866bff5c48658f0800000000000000
+      internalID: -552107918372739043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 3
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173efb66c4231efc0800000000000000
+      internalID: -3467434934375816335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 3
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75922aa632cce9650800000000000000
+      internalID: 6241650586067020119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 3
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bdc3d1fdaa1fde0800000000000000
+      internalID: -1301070942088406252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ink_Spreading_Spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 3
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da49469529be82d00800000000000000
+      internalID: 948266735359005869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ink_Spreading_Spritesheet_0: -5170622855358640501
+      Ink_Spreading_Spritesheet_1: -7479123950349578470
+      Ink_Spreading_Spritesheet_10: 6524713833568749214
+      Ink_Spreading_Spritesheet_11: 298988222479272170
+      Ink_Spreading_Spritesheet_12: -1124828633469640443
+      Ink_Spreading_Spritesheet_13: -552107918372739043
+      Ink_Spreading_Spritesheet_14: -3467434934375816335
+      Ink_Spreading_Spritesheet_15: 6241650586067020119
+      Ink_Spreading_Spritesheet_16: -1301070942088406252
+      Ink_Spreading_Spritesheet_17: 948266735359005869
+      Ink_Spreading_Spritesheet_2: -380968293659648870
+      Ink_Spreading_Spritesheet_3: -1584044019935489303
+      Ink_Spreading_Spritesheet_4: -1282044885344586541
+      Ink_Spreading_Spritesheet_5: -4084521860986600287
+      Ink_Spreading_Spritesheet_6: -7515010599315047107
+      Ink_Spreading_Spritesheet_7: 6877842837705070066
+      Ink_Spreading_Spritesheet_8: 5547217378801348832
+      Ink_Spreading_Spritesheet_9: -1172174780594669684
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

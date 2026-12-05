@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 2b03b60709a8bb847a307edfbe8d34cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5934879938455673869
+    second: Corruption_Static_Preview_Atlas_0
+  - first:
+      213: -4189027387169953312
+    second: Corruption_Static_Preview_Atlas_1
+  - first:
+      213: 6884143079143462252
+    second: Corruption_Static_Preview_Atlas_2
+  - first:
+      213: -431777818620782157
+    second: Corruption_Static_Preview_Atlas_3
+  - first:
+      213: 692696969208191675
+    second: Corruption_Static_Preview_Atlas_4
+  - first:
+      213: -2950965009418348710
+    second: Corruption_Static_Preview_Atlas_5
+  - first:
+      213: -2791445307000599871
+    second: Corruption_Static_Preview_Atlas_6
+  - first:
+      213: 6051851034762787105
+    second: Corruption_Static_Preview_Atlas_7
+  - first:
+      213: 6215538807235035634
+    second: Corruption_Static_Preview_Atlas_8
+  - first:
+      213: -4184822334353845935
+    second: Corruption_Static_Preview_Atlas_9
+  - first:
+      213: -7221098077303665254
+    second: Corruption_Static_Preview_Atlas_10
+  - first:
+      213: 7462671643284926449
+    second: Corruption_Static_Preview_Atlas_11
+  - first:
+      213: 7420402626027962631
+    second: Corruption_Static_Preview_Atlas_12
+  - first:
+      213: -7465659861286489857
+    second: Corruption_Static_Preview_Atlas_13
+  - first:
+      213: 4037276641855090434
+    second: Corruption_Static_Preview_Atlas_14
+  - first:
+      213: 7516995522094544489
+    second: Corruption_Static_Preview_Atlas_15
+  - first:
+      213: 2998322362459229074
+    second: Corruption_Static_Preview_Atlas_16
+  - first:
+      213: -4504172646755937353
+    second: Corruption_Static_Preview_Atlas_17
+  - first:
+      213: 5324983857642731932
+    second: Corruption_Static_Preview_Atlas_18
+  - first:
+      213: 7177542949138004978
+    second: Corruption_Static_Preview_Atlas_19
+  - first:
+      213: -3894125892675240211
+    second: Corruption_Static_Preview_Atlas_20
+  - first:
+      213: -8621608472508123467
+    second: Corruption_Static_Preview_Atlas_21
+  - first:
+      213: -3359167974005836530
+    second: Corruption_Static_Preview_Atlas_22
+  - first:
+      213: -1490300618504951584
+    second: Corruption_Static_Preview_Atlas_23
+  - first:
+      213: -4189236785963212255
+    second: Corruption_Static_Preview_Atlas_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 552
+        width: 202
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c1e341cddec5250800000000000000
+      internalID: 5934879938455673869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 544
+        width: 188
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e92a5929c59dd5c0800000000000000
+      internalID: -4189027387169953312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 544
+        width: 211
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c655f4f18a3698f50800000000000000
+      internalID: 6884143079143462252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 552
+        width: 202
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b917339c54020af0800000000000000
+      internalID: -431777818620782157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 387
+        width: 222
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbad4a23934fc9900800000000000000
+      internalID: 692696969208191675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 369
+        width: 221
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57130575f01c07d0800000000000000
+      internalID: -2950965009418348710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 409
+        width: 183
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4c42784bc249d0800000000000000
+      internalID: -2791445307000599871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 409
+        width: 35
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129bd98b37e7cf350800000000000000
+      internalID: 6051851034762787105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 366
+        width: 216
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f146e42d97024650800000000000000
+      internalID: 6215538807235035634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 465
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151d7b052468ce5c0800000000000000
+      internalID: -4184822334353845935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 366
+        width: 86
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d0f06ce8189cb90800000000000000
+      internalID: -7221098077303665254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 194
+        width: 222
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffe065125cb09760800000000000000
+      internalID: 7462671643284926449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 316
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701c5c69fd09af660800000000000000
+      internalID: 7420402626027962631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 198
+        width: 135
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0702239e5a46890800000000000000
+      internalID: -7465659861286489857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 213
+        width: 221
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f21c127b9470830800000000000000
+      internalID: 4037276641855090434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 198
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966b5a0c99bb15860800000000000000
+      internalID: 7516995522094544489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 232
+        width: 222
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b0e788d4e2c9920800000000000000
+      internalID: 2998322362459229074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 241
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3d41787d6fd71c0800000000000000
+      internalID: -4504172646755937353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 232
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99fb750b9426e940800000000000000
+      internalID: 5324983857642731932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 48
+        width: 191
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbfa73b841cb9360800000000000000
+      internalID: 7177542949138004978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 60
+        width: 113
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deef070f12945f9c0800000000000000
+      internalID: -3894125892675240211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 37
+        width: 191
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6b7a306c4e95880800000000000000
+      internalID: -8621608472508123467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 23
+        width: 222
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0573887686d161d0800000000000000
+      internalID: -3359167974005836530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 23
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8a771cb73615be0800000000000000
+      internalID: -1490300618504951584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corruption_Static_Preview_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 23
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122e9a4b657dcd5c0800000000000000
+      internalID: -4189236785963212255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corruption_Static_Preview_Atlas_0: 5934879938455673869
+      Corruption_Static_Preview_Atlas_1: -4189027387169953312
+      Corruption_Static_Preview_Atlas_10: -7221098077303665254
+      Corruption_Static_Preview_Atlas_11: 7462671643284926449
+      Corruption_Static_Preview_Atlas_12: 7420402626027962631
+      Corruption_Static_Preview_Atlas_13: -7465659861286489857
+      Corruption_Static_Preview_Atlas_14: 4037276641855090434
+      Corruption_Static_Preview_Atlas_15: 7516995522094544489
+      Corruption_Static_Preview_Atlas_16: 2998322362459229074
+      Corruption_Static_Preview_Atlas_17: -4504172646755937353
+      Corruption_Static_Preview_Atlas_18: 5324983857642731932
+      Corruption_Static_Preview_Atlas_19: 7177542949138004978
+      Corruption_Static_Preview_Atlas_2: 6884143079143462252
+      Corruption_Static_Preview_Atlas_20: -3894125892675240211
+      Corruption_Static_Preview_Atlas_21: -8621608472508123467
+      Corruption_Static_Preview_Atlas_22: -3359167974005836530
+      Corruption_Static_Preview_Atlas_23: -1490300618504951584
+      Corruption_Static_Preview_Atlas_24: -4189236785963212255
+      Corruption_Static_Preview_Atlas_3: -431777818620782157
+      Corruption_Static_Preview_Atlas_4: 692696969208191675
+      Corruption_Static_Preview_Atlas_5: -2950965009418348710
+      Corruption_Static_Preview_Atlas_6: -2791445307000599871
+      Corruption_Static_Preview_Atlas_7: 6051851034762787105
+      Corruption_Static_Preview_Atlas_8: 6215538807235035634
+      Corruption_Static_Preview_Atlas_9: -4184822334353845935
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

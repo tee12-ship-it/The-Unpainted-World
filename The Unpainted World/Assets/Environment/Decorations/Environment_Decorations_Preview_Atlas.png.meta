@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 30808857cef0a6a4f84027ea1b51f877
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3655371935559390051
+    second: Environment_Decorations_Preview_Atlas_0
+  - first:
+      213: -8332206391082255161
+    second: Environment_Decorations_Preview_Atlas_1
+  - first:
+      213: 8922502047030538237
+    second: Environment_Decorations_Preview_Atlas_2
+  - first:
+      213: 3672699417833763982
+    second: Environment_Decorations_Preview_Atlas_3
+  - first:
+      213: 4677467306755569717
+    second: Environment_Decorations_Preview_Atlas_4
+  - first:
+      213: -6300188832706959173
+    second: Environment_Decorations_Preview_Atlas_5
+  - first:
+      213: -7485265282817203120
+    second: Environment_Decorations_Preview_Atlas_6
+  - first:
+      213: -3365011728251743130
+    second: Environment_Decorations_Preview_Atlas_7
+  - first:
+      213: -3884305418785140714
+    second: Environment_Decorations_Preview_Atlas_8
+  - first:
+      213: 1900628820178904787
+    second: Environment_Decorations_Preview_Atlas_9
+  - first:
+      213: 6966593598755981608
+    second: Environment_Decorations_Preview_Atlas_10
+  - first:
+      213: -8591881601573092853
+    second: Environment_Decorations_Preview_Atlas_11
+  - first:
+      213: 2776520780712064849
+    second: Environment_Decorations_Preview_Atlas_12
+  - first:
+      213: 9020488068967057076
+    second: Environment_Decorations_Preview_Atlas_13
+  - first:
+      213: -8559004096969953485
+    second: Environment_Decorations_Preview_Atlas_14
+  - first:
+      213: 7314399824406009372
+    second: Environment_Decorations_Preview_Atlas_15
+  - first:
+      213: -3174925223258393137
+    second: Environment_Decorations_Preview_Atlas_16
+  - first:
+      213: 9067031336390209810
+    second: Environment_Decorations_Preview_Atlas_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1082
+        width: 319
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cec037792854dc0800000000000000
+      internalID: -3655371935559390051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1087
+        width: 320
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc7d48ee6e0e5c80800000000000000
+      internalID: -8332206391082255161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1137
+        width: 222
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff63fc965813db70800000000000000
+      internalID: 8922502047030538237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 859
+        width: 251
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84f3c669ac08f230800000000000000
+      internalID: 3672699417833763982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 874
+        width: 238
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5383ba3bbb3b9e040800000000000000
+      internalID: 4677467306755569717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 880
+        width: 252
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb86e90f2ab3198a0800000000000000
+      internalID: -6300188832706959173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 676
+        width: 205
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054ed1842eefe1890800000000000000
+      internalID: -7485265282817203120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 681
+        width: 203
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664188869a31d41d0800000000000000
+      internalID: -3365011728251743130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 699
+        width: 194
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610df223dcc281ac0800000000000000
+      internalID: -3884305418785140714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 513
+        width: 196
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d622ac87d3606a10800000000000000
+      internalID: 1900628820178904787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 518
+        width: 199
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8294c5ca7ff4ea060800000000000000
+      internalID: 6966593598755981608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 544
+        width: 146
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b028502843183c880800000000000000
+      internalID: -8591881601573092853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 224
+        width: 120
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15735dd70fe288620800000000000000
+      internalID: 2776520780712064849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 267
+        width: 115
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64e6b2b163f2d70800000000000000
+      internalID: 9020488068967057076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 323
+        width: 118
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f2ef01f1f483980800000000000000
+      internalID: -8559004096969953485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 23
+        width: 284
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1656ee03e7f18560800000000000000
+      internalID: 7314399824406009372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 34
+        width: 246
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc57147b45660f3d0800000000000000
+      internalID: -3174925223258393137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Decorations_Preview_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 93
+        width: 163
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211bfd416f094dd70800000000000000
+      internalID: 9067031336390209810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Environment_Decorations_Preview_Atlas_0: -3655371935559390051
+      Environment_Decorations_Preview_Atlas_1: -8332206391082255161
+      Environment_Decorations_Preview_Atlas_10: 6966593598755981608
+      Environment_Decorations_Preview_Atlas_11: -8591881601573092853
+      Environment_Decorations_Preview_Atlas_12: 2776520780712064849
+      Environment_Decorations_Preview_Atlas_13: 9020488068967057076
+      Environment_Decorations_Preview_Atlas_14: -8559004096969953485
+      Environment_Decorations_Preview_Atlas_15: 7314399824406009372
+      Environment_Decorations_Preview_Atlas_16: -3174925223258393137
+      Environment_Decorations_Preview_Atlas_17: 9067031336390209810
+      Environment_Decorations_Preview_Atlas_2: 8922502047030538237
+      Environment_Decorations_Preview_Atlas_3: 3672699417833763982
+      Environment_Decorations_Preview_Atlas_4: 4677467306755569717
+      Environment_Decorations_Preview_Atlas_5: -6300188832706959173
+      Environment_Decorations_Preview_Atlas_6: -7485265282817203120
+      Environment_Decorations_Preview_Atlas_7: -3365011728251743130
+      Environment_Decorations_Preview_Atlas_8: -3884305418785140714
+      Environment_Decorations_Preview_Atlas_9: 1900628820178904787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

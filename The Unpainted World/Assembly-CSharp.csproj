@@ -60,6 +60,14 @@
     <Compile Include="Assets\Scripts\RestorationBridge.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets\Environment\Corruptions\README_Developer_Handoff.txt" />
+    <None Include="Assets\Environment\Platforms\README_Developer_Handoff.txt" />
+    <None Include="Assets\UI\README_Developer_Handoff.txt" />
+    <None Include="Assets\Environment\Terrain\README_Developer_Handoff.txt" />
+    <None Include="Assets\Environment\Tileset\README_Developer_Handoff.txt" />
+    <None Include="Assets\Environment\Decorations\README_Developer_Handoff.txt" />
+  </ItemGroup>
+  <ItemGroup>
     <Reference Include="UnityEngine">
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.8f1-x86_64\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
       <Private>False</Private>

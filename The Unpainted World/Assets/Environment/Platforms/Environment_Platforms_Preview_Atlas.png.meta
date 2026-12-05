@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: ae78dd7741e72814f9e9386b270f07a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5906550219574146475
+    second: Environment_Platforms_Preview_Atlas_0
+  - first:
+      213: -5793409654789952044
+    second: Environment_Platforms_Preview_Atlas_1
+  - first:
+      213: 7655378756539561377
+    second: Environment_Platforms_Preview_Atlas_2
+  - first:
+      213: 8035679806639852590
+    second: Environment_Platforms_Preview_Atlas_3
+  - first:
+      213: 1859362731645233196
+    second: Environment_Platforms_Preview_Atlas_4
+  - first:
+      213: -7792514267371964405
+    second: Environment_Platforms_Preview_Atlas_5
+  - first:
+      213: 3476602671362575661
+    second: Environment_Platforms_Preview_Atlas_6
+  - first:
+      213: 5653126486315986962
+    second: Environment_Platforms_Preview_Atlas_7
+  - first:
+      213: 8410912791636126456
+    second: Environment_Platforms_Preview_Atlas_8
+  - first:
+      213: 6249171103285861257
+    second: Environment_Platforms_Preview_Atlas_9
+  - first:
+      213: 5828602550915716697
+    second: Environment_Platforms_Preview_Atlas_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1126
+        width: 281
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f8b5612848f150800000000000000
+      internalID: 5906550219574146475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1062
+        width: 483
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd2def1d9ca99fa0800000000000000
+      internalID: -5793409654789952044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 626
+        width: 843
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5bc9c4b6e5d3a60800000000000000
+      internalID: 7655378756539561377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 837
+        width: 328
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c4c839538748f60800000000000000
+      internalID: 8035679806639852590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 365
+        width: 697
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2860589d88cdc910800000000000000
+      internalID: 1859362731645233196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 585
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0871227f8d6bd390800000000000000
+      internalID: -7792514267371964405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 586
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d8db3b5bf5f3030800000000000000
+      internalID: 3476602671362575661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 390
+        width: 408
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21077377690f37e40800000000000000
+      internalID: 5653126486315986962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 432
+        width: 181
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faa24efe9099b470800000000000000
+      internalID: 8410912791636126456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 45
+        width: 709
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b5df7420489b650800000000000000
+      internalID: 6249171103285861257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Platforms_Preview_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 31
+        width: 393
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9565448832b53e050800000000000000
+      internalID: 5828602550915716697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Environment_Platforms_Preview_Atlas_0: 5906550219574146475
+      Environment_Platforms_Preview_Atlas_1: -5793409654789952044
+      Environment_Platforms_Preview_Atlas_10: 5828602550915716697
+      Environment_Platforms_Preview_Atlas_2: 7655378756539561377
+      Environment_Platforms_Preview_Atlas_3: 8035679806639852590
+      Environment_Platforms_Preview_Atlas_4: 1859362731645233196
+      Environment_Platforms_Preview_Atlas_5: -7792514267371964405
+      Environment_Platforms_Preview_Atlas_6: 3476602671362575661
+      Environment_Platforms_Preview_Atlas_7: 5653126486315986962
+      Environment_Platforms_Preview_Atlas_8: 8410912791636126456
+      Environment_Platforms_Preview_Atlas_9: 6249171103285861257
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

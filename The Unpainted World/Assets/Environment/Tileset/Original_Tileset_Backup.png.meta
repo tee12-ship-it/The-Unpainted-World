@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: cf6bf9eedc963794fbcfc7bd276c2b4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6922683688512922050
+    second: Original_Tileset_Backup_0
+  - first:
+      213: -2590386951508780145
+    second: Original_Tileset_Backup_1
+  - first:
+      213: -4971794586343806921
+    second: Original_Tileset_Backup_2
+  - first:
+      213: 4287766082643338690
+    second: Original_Tileset_Backup_3
+  - first:
+      213: -5086713481984244697
+    second: Original_Tileset_Backup_4
+  - first:
+      213: -6096774825182259588
+    second: Original_Tileset_Backup_5
+  - first:
+      213: -8939606032817187896
+    second: Original_Tileset_Backup_6
+  - first:
+      213: -5976695734290759437
+    second: Original_Tileset_Backup_7
+  - first:
+      213: 5675436852987939794
+    second: Original_Tileset_Backup_8
+  - first:
+      213: -2592631680797768824
+    second: Original_Tileset_Backup_9
+  - first:
+      213: 4114250938462905592
+    second: Original_Tileset_Backup_10
+  - first:
+      213: -6551149866991745076
+    second: Original_Tileset_Backup_11
+  - first:
+      213: -1777866181453768563
+    second: Original_Tileset_Backup_12
+  - first:
+      213: 2669759696874573420
+    second: Original_Tileset_Backup_13
+  - first:
+      213: 6819937906876761650
+    second: Original_Tileset_Backup_14
+  - first:
+      213: -2024020264733602635
+    second: Original_Tileset_Backup_15
+  - first:
+      213: 5766274154748936419
+    second: Original_Tileset_Backup_16
+  - first:
+      213: 1609947876583054844
+    second: Original_Tileset_Backup_17
+  - first:
+      213: -1148396241555883962
+    second: Original_Tileset_Backup_18
+  - first:
+      213: -4096253294645994784
+    second: Original_Tileset_Backup_19
+  - first:
+      213: 2095947331188817446
+    second: Original_Tileset_Backup_20
+  - first:
+      213: -562792816138581534
+    second: Original_Tileset_Backup_21
+  - first:
+      213: 7050222930888020705
+    second: Original_Tileset_Backup_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_0
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 408
+        width: 388
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c124320320521060800000000000000
+      internalID: 6922683688512922050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_1
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 827
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b1384cac81d0cd0800000000000000
+      internalID: -2590386951508780145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 394
+        width: 313
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73864c85a23a00bb0800000000000000
+      internalID: -4971794586343806921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_3
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 434
+        width: 314
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5acebd884318b30800000000000000
+      internalID: 4287766082643338690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_4
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 459
+        width: 338
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7248328e90d5869b0800000000000000
+      internalID: -5086713481984244697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 428
+        width: 368
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76977d3997e36ba0800000000000000
+      internalID: -6096774825182259588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_6
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 773
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c31efd5da320f380800000000000000
+      internalID: -8939606032817187896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_7
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 447
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0c10345e28e0da0800000000000000
+      internalID: -5976695734290759437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_8
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 418
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbc18f7fb333ce40800000000000000
+      internalID: 5675436852987939794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_9
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 450
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88300a0093f150cd0800000000000000
+      internalID: -2592631680797768824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_10
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 440
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f426e72e61c81930800000000000000
+      internalID: 4114250938462905592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_11
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 430
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc70c9bc7e3a515a0800000000000000
+      internalID: -6551149866991745076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_12
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 450
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889444a020c357e0800000000000000
+      internalID: -1777866181453768563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_13
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 429
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e0ddf9c44ec0520800000000000000
+      internalID: 2669759696874573420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_14
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 428
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2364c99846945ae50800000000000000
+      internalID: 6819937906876761650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_15
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 418
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc8c5efa4c39e3e0800000000000000
+      internalID: -2024020264733602635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_16
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 17
+        width: 328
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0835feacbe50050800000000000000
+      internalID: 5766274154748936419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 295
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd90aa501fa75610800000000000000
+      internalID: 1609947876583054844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_18
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 17
+        width: 311
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648faa8e3b31010f0800000000000000
+      internalID: -1148396241555883962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_19
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 96
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea1a96d45f2727c0800000000000000
+      internalID: -4096253294645994784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_20
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 299
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62eff6f2efc461d10800000000000000
+      internalID: 2095947331188817446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_21
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 57
+        width: 320
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e90bef5aee8038f0800000000000000
+      internalID: -562792816138581534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Tileset_Backup_22
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 55
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2d4e6e66c67d160800000000000000
+      internalID: 7050222930888020705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Original_Tileset_Backup_0: 6922683688512922050
+      Original_Tileset_Backup_1: -2590386951508780145
+      Original_Tileset_Backup_10: 4114250938462905592
+      Original_Tileset_Backup_11: -6551149866991745076
+      Original_Tileset_Backup_12: -1777866181453768563
+      Original_Tileset_Backup_13: 2669759696874573420
+      Original_Tileset_Backup_14: 6819937906876761650
+      Original_Tileset_Backup_15: -2024020264733602635
+      Original_Tileset_Backup_16: 5766274154748936419
+      Original_Tileset_Backup_17: 1609947876583054844
+      Original_Tileset_Backup_18: -1148396241555883962
+      Original_Tileset_Backup_19: -4096253294645994784
+      Original_Tileset_Backup_2: -4971794586343806921
+      Original_Tileset_Backup_20: 2095947331188817446
+      Original_Tileset_Backup_21: -562792816138581534
+      Original_Tileset_Backup_22: 7050222930888020705
+      Original_Tileset_Backup_3: 4287766082643338690
+      Original_Tileset_Backup_4: -5086713481984244697
+      Original_Tileset_Backup_5: -6096774825182259588
+      Original_Tileset_Backup_6: -8939606032817187896
+      Original_Tileset_Backup_7: -5976695734290759437
+      Original_Tileset_Backup_8: 5675436852987939794
+      Original_Tileset_Backup_9: -2592631680797768824
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

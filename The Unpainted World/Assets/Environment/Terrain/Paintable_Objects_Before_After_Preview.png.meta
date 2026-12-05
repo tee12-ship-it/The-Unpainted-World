@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 7021515ed365fb34882ef8317f94134f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8075015592634533513
+    second: Paintable_Objects_Before_After_Preview_0
+  - first:
+      213: 3476210453053689384
+    second: Paintable_Objects_Before_After_Preview_1
+  - first:
+      213: -273012370423126998
+    second: Paintable_Objects_Before_After_Preview_2
+  - first:
+      213: 4667711068553926105
+    second: Paintable_Objects_Before_After_Preview_3
+  - first:
+      213: -8432273182930693871
+    second: Paintable_Objects_Before_After_Preview_4
+  - first:
+      213: -9156951780986042936
+    second: Paintable_Objects_Before_After_Preview_5
+  - first:
+      213: -3901831917418162103
+    second: Paintable_Objects_Before_After_Preview_6
+  - first:
+      213: 3055994658808315849
+    second: Paintable_Objects_Before_After_Preview_7
+  - first:
+      213: 1602476076409247027
+    second: Paintable_Objects_Before_After_Preview_8
+  - first:
+      213: 7593474282282540913
+    second: Paintable_Objects_Before_After_Preview_9
+  - first:
+      213: -1249949462379732912
+    second: Paintable_Objects_Before_After_Preview_10
+  - first:
+      213: -6019090920602475531
+    second: Paintable_Objects_Before_After_Preview_11
+  - first:
+      213: -5136334877140629388
+    second: Paintable_Objects_Before_After_Preview_12
+  - first:
+      213: -1096176491441550184
+    second: Paintable_Objects_Before_After_Preview_13
+  - first:
+      213: -7486999822393473385
+    second: Paintable_Objects_Before_After_Preview_14
+  - first:
+      213: 8522870338428718195
+    second: Paintable_Objects_Before_After_Preview_15
+  - first:
+      213: 1336709478814338991
+    second: Paintable_Objects_Before_After_Preview_16
+  - first:
+      213: -3480238739705502362
+    second: Paintable_Objects_Before_After_Preview_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1289
+        width: 147
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986c8b2f5e7301070800000000000000
+      internalID: 8075015592634533513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_1
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1289
+        width: 201
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ec3c24dfafd3030800000000000000
+      internalID: 3476210453053689384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_2
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1111
+        width: 165
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2464a112b0163cf0800000000000000
+      internalID: -273012370423126998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_3
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1144
+        width: 161
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5d05b7c7a07c040800000000000000
+      internalID: 4667711068553926105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_4
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1111
+        width: 98
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1111d5a573c8afa80800000000000000
+      internalID: -8432273182930693871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_5
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1111
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c542fceed8fbe080800000000000000
+      internalID: -9156951780986042936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 937
+        width: 195
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948520d3b88e9d9c0800000000000000
+      internalID: -3901831917418162103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 937
+        width: 199
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfb2c963f2196a20800000000000000
+      internalID: 3055994658808315849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_8
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 760
+        width: 212
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3355f6f40832d3610800000000000000
+      internalID: 1602476076409247027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 761
+        width: 221
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fd386b0a0716960800000000000000
+      internalID: 7593474282282540913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 583
+        width: 205
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0506aa3269947aee0800000000000000
+      internalID: -1249949462379732912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 583
+        width: 210
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3e5beb2b4e77ca0800000000000000
+      internalID: -6019090920602475531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 408
+        width: 206
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478459884a218b8b0800000000000000
+      internalID: -5136334877140629388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_13
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 408
+        width: 211
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c0e70f94999c0f0800000000000000
+      internalID: -1096176491441550184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_14
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 231
+        width: 164
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79603d05455d81890800000000000000
+      internalID: -7486999822393473385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_15
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 231
+        width: 173
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cc1ccaa61574670800000000000000
+      internalID: 8522870338428718195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 55
+        width: 172
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf40a45032fc8210800000000000000
+      internalID: 1336709478814338991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paintable_Objects_Before_After_Preview_17
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 55
+        width: 172
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665ec4a2e45b3bfc0800000000000000
+      internalID: -3480238739705502362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Paintable_Objects_Before_After_Preview_0: 8075015592634533513
+      Paintable_Objects_Before_After_Preview_1: 3476210453053689384
+      Paintable_Objects_Before_After_Preview_10: -1249949462379732912
+      Paintable_Objects_Before_After_Preview_11: -6019090920602475531
+      Paintable_Objects_Before_After_Preview_12: -5136334877140629388
+      Paintable_Objects_Before_After_Preview_13: -1096176491441550184
+      Paintable_Objects_Before_After_Preview_14: -7486999822393473385
+      Paintable_Objects_Before_After_Preview_15: 8522870338428718195
+      Paintable_Objects_Before_After_Preview_16: 1336709478814338991
+      Paintable_Objects_Before_After_Preview_17: -3480238739705502362
+      Paintable_Objects_Before_After_Preview_2: -273012370423126998
+      Paintable_Objects_Before_After_Preview_3: 4667711068553926105
+      Paintable_Objects_Before_After_Preview_4: -8432273182930693871
+      Paintable_Objects_Before_After_Preview_5: -9156951780986042936
+      Paintable_Objects_Before_After_Preview_6: -3901831917418162103
+      Paintable_Objects_Before_After_Preview_7: 3055994658808315849
+      Paintable_Objects_Before_After_Preview_8: 1602476076409247027
+      Paintable_Objects_Before_After_Preview_9: 7593474282282540913
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

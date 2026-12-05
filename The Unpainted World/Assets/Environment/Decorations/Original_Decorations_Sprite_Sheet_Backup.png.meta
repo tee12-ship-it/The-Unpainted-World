@@ -1,0 +1,2379 @@
+fileFormatVersion: 2
+guid: eac7a6bd47881404caf8f4435f7c6cf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4599772591145469743
+    second: Original_Decorations_Sprite_Sheet_Backup_0
+  - first:
+      213: 2402362067549595881
+    second: Original_Decorations_Sprite_Sheet_Backup_1
+  - first:
+      213: -7268585664654553038
+    second: Original_Decorations_Sprite_Sheet_Backup_2
+  - first:
+      213: 2377317472096481265
+    second: Original_Decorations_Sprite_Sheet_Backup_3
+  - first:
+      213: -4650729778174748331
+    second: Original_Decorations_Sprite_Sheet_Backup_4
+  - first:
+      213: 4262774017281682638
+    second: Original_Decorations_Sprite_Sheet_Backup_5
+  - first:
+      213: -6100103990162539170
+    second: Original_Decorations_Sprite_Sheet_Backup_6
+  - first:
+      213: 5706100352699974295
+    second: Original_Decorations_Sprite_Sheet_Backup_7
+  - first:
+      213: 7936392724560535753
+    second: Original_Decorations_Sprite_Sheet_Backup_8
+  - first:
+      213: -7795096210160666901
+    second: Original_Decorations_Sprite_Sheet_Backup_9
+  - first:
+      213: 2283578810004893362
+    second: Original_Decorations_Sprite_Sheet_Backup_10
+  - first:
+      213: -32358928588084672
+    second: Original_Decorations_Sprite_Sheet_Backup_11
+  - first:
+      213: -1463514842287279504
+    second: Original_Decorations_Sprite_Sheet_Backup_12
+  - first:
+      213: 8248101483682300729
+    second: Original_Decorations_Sprite_Sheet_Backup_13
+  - first:
+      213: -8205339800519360990
+    second: Original_Decorations_Sprite_Sheet_Backup_14
+  - first:
+      213: -8269732165968717703
+    second: Original_Decorations_Sprite_Sheet_Backup_15
+  - first:
+      213: 7610027214823108966
+    second: Original_Decorations_Sprite_Sheet_Backup_16
+  - first:
+      213: -7802643226264944046
+    second: Original_Decorations_Sprite_Sheet_Backup_17
+  - first:
+      213: 3214088018158497367
+    second: Original_Decorations_Sprite_Sheet_Backup_18
+  - first:
+      213: -6557782638591549490
+    second: Original_Decorations_Sprite_Sheet_Backup_19
+  - first:
+      213: 5985999309998650370
+    second: Original_Decorations_Sprite_Sheet_Backup_20
+  - first:
+      213: 4411295425976314155
+    second: Original_Decorations_Sprite_Sheet_Backup_21
+  - first:
+      213: -2282410606642471962
+    second: Original_Decorations_Sprite_Sheet_Backup_22
+  - first:
+      213: -4864476884213320335
+    second: Original_Decorations_Sprite_Sheet_Backup_23
+  - first:
+      213: -5424120460583452911
+    second: Original_Decorations_Sprite_Sheet_Backup_24
+  - first:
+      213: 5842665067717619003
+    second: Original_Decorations_Sprite_Sheet_Backup_25
+  - first:
+      213: -5761450803004332521
+    second: Original_Decorations_Sprite_Sheet_Backup_26
+  - first:
+      213: 7142285879229696077
+    second: Original_Decorations_Sprite_Sheet_Backup_27
+  - first:
+      213: 4176374741783372910
+    second: Original_Decorations_Sprite_Sheet_Backup_28
+  - first:
+      213: -7938204061498907060
+    second: Original_Decorations_Sprite_Sheet_Backup_29
+  - first:
+      213: -8826467751556851360
+    second: Original_Decorations_Sprite_Sheet_Backup_30
+  - first:
+      213: -7455824706650067138
+    second: Original_Decorations_Sprite_Sheet_Backup_31
+  - first:
+      213: 7892380021205051574
+    second: Original_Decorations_Sprite_Sheet_Backup_32
+  - first:
+      213: -2908764415991307364
+    second: Original_Decorations_Sprite_Sheet_Backup_33
+  - first:
+      213: 7669139232272460006
+    second: Original_Decorations_Sprite_Sheet_Backup_34
+  - first:
+      213: 2090034614332626332
+    second: Original_Decorations_Sprite_Sheet_Backup_35
+  - first:
+      213: 49545414701544063
+    second: Original_Decorations_Sprite_Sheet_Backup_36
+  - first:
+      213: 1154157631698427673
+    second: Original_Decorations_Sprite_Sheet_Backup_37
+  - first:
+      213: 6216130182797968078
+    second: Original_Decorations_Sprite_Sheet_Backup_38
+  - first:
+      213: 980539326282212765
+    second: Original_Decorations_Sprite_Sheet_Backup_39
+  - first:
+      213: 7189368762979190057
+    second: Original_Decorations_Sprite_Sheet_Backup_40
+  - first:
+      213: 3573950322928898712
+    second: Original_Decorations_Sprite_Sheet_Backup_41
+  - first:
+      213: -1877649655441154715
+    second: Original_Decorations_Sprite_Sheet_Backup_42
+  - first:
+      213: -8992468627530247003
+    second: Original_Decorations_Sprite_Sheet_Backup_43
+  - first:
+      213: 829821007676018776
+    second: Original_Decorations_Sprite_Sheet_Backup_44
+  - first:
+      213: 8932066506403132400
+    second: Original_Decorations_Sprite_Sheet_Backup_45
+  - first:
+      213: -2192104487474071755
+    second: Original_Decorations_Sprite_Sheet_Backup_46
+  - first:
+      213: 4409269821531517860
+    second: Original_Decorations_Sprite_Sheet_Backup_47
+  - first:
+      213: 3859207336259926362
+    second: Original_Decorations_Sprite_Sheet_Backup_48
+  - first:
+      213: 1748620409441257662
+    second: Original_Decorations_Sprite_Sheet_Backup_49
+  - first:
+      213: -6355276078521811235
+    second: Original_Decorations_Sprite_Sheet_Backup_50
+  - first:
+      213: 599845694507886143
+    second: Original_Decorations_Sprite_Sheet_Backup_51
+  - first:
+      213: -3086043898312006847
+    second: Original_Decorations_Sprite_Sheet_Backup_52
+  - first:
+      213: 6699004439697717722
+    second: Original_Decorations_Sprite_Sheet_Backup_53
+  - first:
+      213: -5165318362569682009
+    second: Original_Decorations_Sprite_Sheet_Backup_54
+  - first:
+      213: 8868413439261522638
+    second: Original_Decorations_Sprite_Sheet_Backup_55
+  - first:
+      213: -9144880311440681079
+    second: Original_Decorations_Sprite_Sheet_Backup_56
+  - first:
+      213: 9001638552473172680
+    second: Original_Decorations_Sprite_Sheet_Backup_57
+  - first:
+      213: 8438487215762914246
+    second: Original_Decorations_Sprite_Sheet_Backup_58
+  - first:
+      213: 2627379864608379983
+    second: Original_Decorations_Sprite_Sheet_Backup_59
+  - first:
+      213: 4411226607579409988
+    second: Original_Decorations_Sprite_Sheet_Backup_60
+  - first:
+      213: 38310281206238788
+    second: Original_Decorations_Sprite_Sheet_Backup_61
+  - first:
+      213: 5312071617848866012
+    second: Original_Decorations_Sprite_Sheet_Backup_62
+  - first:
+      213: 5278271057711513852
+    second: Original_Decorations_Sprite_Sheet_Backup_63
+  - first:
+      213: 6787557743412121924
+    second: Original_Decorations_Sprite_Sheet_Backup_64
+  - first:
+      213: 400191408253786271
+    second: Original_Decorations_Sprite_Sheet_Backup_65
+  - first:
+      213: 7590419363116105179
+    second: Original_Decorations_Sprite_Sheet_Backup_66
+  - first:
+      213: -581579486756433627
+    second: Original_Decorations_Sprite_Sheet_Backup_67
+  - first:
+      213: -1054535397184124713
+    second: Original_Decorations_Sprite_Sheet_Backup_68
+  - first:
+      213: 7372684595074285200
+    second: Original_Decorations_Sprite_Sheet_Backup_69
+  - first:
+      213: 7660559173228393839
+    second: Original_Decorations_Sprite_Sheet_Backup_70
+  - first:
+      213: -4405321528708753301
+    second: Original_Decorations_Sprite_Sheet_Backup_71
+  - first:
+      213: 5097366156851563030
+    second: Original_Decorations_Sprite_Sheet_Backup_72
+  - first:
+      213: 4208183135070514938
+    second: Original_Decorations_Sprite_Sheet_Backup_73
+  - first:
+      213: -470325031319337947
+    second: Original_Decorations_Sprite_Sheet_Backup_74
+  - first:
+      213: 7678042588138823784
+    second: Original_Decorations_Sprite_Sheet_Backup_75
+  - first:
+      213: 92140898958801616
+    second: Original_Decorations_Sprite_Sheet_Backup_76
+  - first:
+      213: 2716240281859079201
+    second: Original_Decorations_Sprite_Sheet_Backup_77
+  - first:
+      213: 4697666415761222537
+    second: Original_Decorations_Sprite_Sheet_Backup_78
+  - first:
+      213: -9080021798173482504
+    second: Original_Decorations_Sprite_Sheet_Backup_79
+  - first:
+      213: -3819241627775253895
+    second: Original_Decorations_Sprite_Sheet_Backup_80
+  - first:
+      213: 2896217237292876165
+    second: Original_Decorations_Sprite_Sheet_Backup_81
+  - first:
+      213: -3620683472500560994
+    second: Original_Decorations_Sprite_Sheet_Backup_82
+  - first:
+      213: 7473820859320875177
+    second: Original_Decorations_Sprite_Sheet_Backup_83
+  - first:
+      213: 1909308537641602438
+    second: Original_Decorations_Sprite_Sheet_Backup_84
+  - first:
+      213: 1122118566049444368
+    second: Original_Decorations_Sprite_Sheet_Backup_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 932
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d83231f2335a20c0800000000000000
+      internalID: -4599772591145469743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_1
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 521
+        width: 272
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8aa2a7297e65120800000000000000
+      internalID: 2402362067549595881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_2
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 515
+        width: 280
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d4ce39dbc02b90800000000000000
+      internalID: -7268585664654553038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_3
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 698
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffe3a235adedf020800000000000000
+      internalID: 2377317472096481265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_4
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 434
+        width: 299
+        height: 447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559109948e9457fb0800000000000000
+      internalID: -4650729778174748331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_5
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 680
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecce6d1326a682b30800000000000000
+      internalID: 4262774017281682638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_6
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 652
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d3b6d9db3185ba0800000000000000
+      internalID: -6100103990162539170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_7
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 569
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792c96fd904203f40800000000000000
+      internalID: 5706100352699974295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_8
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 549
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0ec69522bb32e60800000000000000
+      internalID: 7936392724560535753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_9
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 530
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6316b0c4142d390800000000000000
+      internalID: -7795096210160666901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_10
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 541
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be63fa24d6e0bf10800000000000000
+      internalID: 2283578810004893362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_11
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 547
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ae134d9b90d8ff0800000000000000
+      internalID: -32358928588084672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_12
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 537
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07274f5410d80bbe0800000000000000
+      internalID: -1463514842287279504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 489
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933814e5994277270800000000000000
+      internalID: 8248101483682300729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_14
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 507
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e3ba8dce6c02e80800000000000000
+      internalID: -8205339800519360990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_15
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 520
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97810d3f8620c3d80800000000000000
+      internalID: -8269732165968717703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_16
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 520
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6613696ae6f3c9960800000000000000
+      internalID: 7610027214823108966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_17
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 499
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252ce5d635177b390800000000000000
+      internalID: -7802643226264944046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_18
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 499
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e2d27060cba9c20800000000000000
+      internalID: 3214088018158497367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_19
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 499
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfd6805f631ef4a0800000000000000
+      internalID: -6557782638591549490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_20
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 485
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204f33248aa821350800000000000000
+      internalID: 5985999309998650370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_21
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 505
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29af9061d1183d30800000000000000
+      internalID: 4411295425976314155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_22
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 507
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebdd7f55af3350e0800000000000000
+      internalID: -2282410606642471962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_23
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 483
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175bd520c08ed7cb0800000000000000
+      internalID: -4864476884213320335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 301
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fbef7ed27a9b4b0800000000000000
+      internalID: -5424120460583452911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_25
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 491
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d64ee5ce0551150800000000000000
+      internalID: 5842665067717619003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 489
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716a90825073b00b0800000000000000
+      internalID: -5761450803004332521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_27
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 489
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4846cb6a2f7e1360800000000000000
+      internalID: 7142285879229696077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_28
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 487
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6469e443b675f930800000000000000
+      internalID: 4176374741783372910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_29
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 479
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c466bc7e675d5d190800000000000000
+      internalID: -7938204061498907060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_30
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 481
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06953073856128580800000000000000
+      internalID: -8826467751556851360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_31
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 475
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3faa849ee6978890800000000000000
+      internalID: -7455824706650067138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_32
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 477
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8215c40dd578d60800000000000000
+      internalID: 7892380021205051574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_33
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 215
+        width: 287
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93aa89cc2ef1a7d0800000000000000
+      internalID: -2908764415991307364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_34
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 221
+        width: 231
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8ac98bf714e6a60800000000000000
+      internalID: 7669139232272460006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_35
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 244
+        width: 294
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c951193886b410d10800000000000000
+      internalID: 2090034614332626332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_36
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 176
+        width: 322
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72f88bca4500b000800000000000000
+      internalID: 49545414701544063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_37
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 459
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fd0344044640010800000000000000
+      internalID: 1154157631698427673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_38
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 459
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2c14f7771244650800000000000000
+      internalID: 6216130182797968078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_39
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 441
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d952a5772539b9d00800000000000000
+      internalID: 980539326282212765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_40
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 241
+        width: 221
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9250aac8cc4c5c360800000000000000
+      internalID: 7189368762979190057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_41
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 434
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892d11312e8399130800000000000000
+      internalID: 3573950322928898712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_42
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 420
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d9bca269f31f5e0800000000000000
+      internalID: -1877649655441154715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_43
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 398
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4173a6d65543380800000000000000
+      internalID: -8992468627530247003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_44
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 388
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8509fa55fcd148b00800000000000000
+      internalID: 829821007676018776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_45
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 386
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3b258d92315fb70800000000000000
+      internalID: 8932066506403132400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_46
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 346
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537719935941491e0800000000000000
+      internalID: -2192104487474071755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_47
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 358
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a37c379a8fd03d30800000000000000
+      internalID: 4409269821531517860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_48
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 311
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59ba5810a8ae8530800000000000000
+      internalID: 3859207336259926362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_49
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 345
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb88ebf6ff8544810800000000000000
+      internalID: 1748620409441257662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_50
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 323
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde7b2a04168dc7a0800000000000000
+      internalID: -6355276078521811235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 219
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36a0352b74135800800000000000000
+      internalID: 599845694507886143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_52
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 289
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e9dfcc6b2c25d0800000000000000
+      internalID: -3086043898312006847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_53
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad972f88b05a7fc50800000000000000
+      internalID: 6699004439697717722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_54
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 281
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a35b37f05a1158b0800000000000000
+      internalID: -5165318362569682009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_55
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 257
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecabb70490fe21b70800000000000000
+      internalID: 8868413439261522638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_56
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 0
+        width: 247
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9875d13fecbd61180800000000000000
+      internalID: -9144880311440681079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_57
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 299
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caff9c129e3cec70800000000000000
+      internalID: 9001638552473172680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_58
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 293
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb3939e9678b1570800000000000000
+      internalID: 8438487215762914246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_59
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 273
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f441ffff014567420800000000000000
+      internalID: 2627379864608379983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_60
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 259
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ea5885a33d73d30800000000000000
+      internalID: 4411226607579409988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_61
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 293
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e0b8e6ffa188000800000000000000
+      internalID: 38310281206238788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_62
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 289
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4f05bedf448b940800000000000000
+      internalID: 5312071617848866012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_63
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 275
+        width: 17
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0ce1fbf8f204940800000000000000
+      internalID: 5278271057711513852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_64
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 78
+        width: 152
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441188c3ecf323e50800000000000000
+      internalID: 6787557743412121924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_65
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 253
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98512b27f3cd8500800000000000000
+      internalID: 400191408253786271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_66
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 255
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd38cae136965960800000000000000
+      internalID: 7590419363116105179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 211
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219a33c980dde7f0800000000000000
+      internalID: -581579486756433627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_68
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 0
+        width: 362
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8c3c7b4a98d51f0800000000000000
+      internalID: -1054535397184124713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_69
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 0
+        width: 277
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09eb56ab399015660800000000000000
+      internalID: 7372684595074285200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_70
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 178
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65732d0bf5cf4a60800000000000000
+      internalID: 7660559173228393839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_71
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 192
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b681fe7f8672dd2c0800000000000000
+      internalID: -4405321528708753301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_72
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 192
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a4c3d338b7db640800000000000000
+      internalID: 5097366156851563030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_73
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 194
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afeeaa3f348766a30800000000000000
+      internalID: 4208183135070514938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_74
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 80
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248c3b30e11979f0800000000000000
+      internalID: -470325031319337947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_75
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 114
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860e55ccd03ed8a60800000000000000
+      internalID: 7678042588138823784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_76
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 0
+        width: 269
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da79bfc8a9574100800000000000000
+      internalID: 92140898958801616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_77
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 102
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c31d4252602b520800000000000000
+      internalID: 2716240281859079201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_78
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 96
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98beab047b6713140800000000000000
+      internalID: 4697666415761222537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_79
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 95
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1e01758484df180800000000000000
+      internalID: -9080021798173482504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_80
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 80
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972421989f35ffac0800000000000000
+      internalID: -3819241627775253895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_81
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 102
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58184358b3e613820800000000000000
+      internalID: 2896217237292876165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_82
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 102
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9be971a09fb0cdc0800000000000000
+      internalID: -3620683472500560994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_83
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 0
+        width: 84
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8b9ba397858b760800000000000000
+      internalID: 7473820859320875177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_84
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 0
+        width: 61
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d8fb0cff93f7a10800000000000000
+      internalID: 1909308537641602438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Decorations_Sprite_Sheet_Backup_85
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 0
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0127f3df3e0929f00800000000000000
+      internalID: 1122118566049444368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Original_Decorations_Sprite_Sheet_Backup_0: -4599772591145469743
+      Original_Decorations_Sprite_Sheet_Backup_1: 2402362067549595881
+      Original_Decorations_Sprite_Sheet_Backup_10: 2283578810004893362
+      Original_Decorations_Sprite_Sheet_Backup_11: -32358928588084672
+      Original_Decorations_Sprite_Sheet_Backup_12: -1463514842287279504
+      Original_Decorations_Sprite_Sheet_Backup_13: 8248101483682300729
+      Original_Decorations_Sprite_Sheet_Backup_14: -8205339800519360990
+      Original_Decorations_Sprite_Sheet_Backup_15: -8269732165968717703
+      Original_Decorations_Sprite_Sheet_Backup_16: 7610027214823108966
+      Original_Decorations_Sprite_Sheet_Backup_17: -7802643226264944046
+      Original_Decorations_Sprite_Sheet_Backup_18: 3214088018158497367
+      Original_Decorations_Sprite_Sheet_Backup_19: -6557782638591549490
+      Original_Decorations_Sprite_Sheet_Backup_2: -7268585664654553038
+      Original_Decorations_Sprite_Sheet_Backup_20: 5985999309998650370
+      Original_Decorations_Sprite_Sheet_Backup_21: 4411295425976314155
+      Original_Decorations_Sprite_Sheet_Backup_22: -2282410606642471962
+      Original_Decorations_Sprite_Sheet_Backup_23: -4864476884213320335
+      Original_Decorations_Sprite_Sheet_Backup_24: -5424120460583452911
+      Original_Decorations_Sprite_Sheet_Backup_25: 5842665067717619003
+      Original_Decorations_Sprite_Sheet_Backup_26: -5761450803004332521
+      Original_Decorations_Sprite_Sheet_Backup_27: 7142285879229696077
+      Original_Decorations_Sprite_Sheet_Backup_28: 4176374741783372910
+      Original_Decorations_Sprite_Sheet_Backup_29: -7938204061498907060
+      Original_Decorations_Sprite_Sheet_Backup_3: 2377317472096481265
+      Original_Decorations_Sprite_Sheet_Backup_30: -8826467751556851360
+      Original_Decorations_Sprite_Sheet_Backup_31: -7455824706650067138
+      Original_Decorations_Sprite_Sheet_Backup_32: 7892380021205051574
+      Original_Decorations_Sprite_Sheet_Backup_33: -2908764415991307364
+      Original_Decorations_Sprite_Sheet_Backup_34: 7669139232272460006
+      Original_Decorations_Sprite_Sheet_Backup_35: 2090034614332626332
+      Original_Decorations_Sprite_Sheet_Backup_36: 49545414701544063
+      Original_Decorations_Sprite_Sheet_Backup_37: 1154157631698427673
+      Original_Decorations_Sprite_Sheet_Backup_38: 6216130182797968078
+      Original_Decorations_Sprite_Sheet_Backup_39: 980539326282212765
+      Original_Decorations_Sprite_Sheet_Backup_4: -4650729778174748331
+      Original_Decorations_Sprite_Sheet_Backup_40: 7189368762979190057
+      Original_Decorations_Sprite_Sheet_Backup_41: 3573950322928898712
+      Original_Decorations_Sprite_Sheet_Backup_42: -1877649655441154715
+      Original_Decorations_Sprite_Sheet_Backup_43: -8992468627530247003
+      Original_Decorations_Sprite_Sheet_Backup_44: 829821007676018776
+      Original_Decorations_Sprite_Sheet_Backup_45: 8932066506403132400
+      Original_Decorations_Sprite_Sheet_Backup_46: -2192104487474071755
+      Original_Decorations_Sprite_Sheet_Backup_47: 4409269821531517860
+      Original_Decorations_Sprite_Sheet_Backup_48: 3859207336259926362
+      Original_Decorations_Sprite_Sheet_Backup_49: 1748620409441257662
+      Original_Decorations_Sprite_Sheet_Backup_5: 4262774017281682638
+      Original_Decorations_Sprite_Sheet_Backup_50: -6355276078521811235
+      Original_Decorations_Sprite_Sheet_Backup_51: 599845694507886143
+      Original_Decorations_Sprite_Sheet_Backup_52: -3086043898312006847
+      Original_Decorations_Sprite_Sheet_Backup_53: 6699004439697717722
+      Original_Decorations_Sprite_Sheet_Backup_54: -5165318362569682009
+      Original_Decorations_Sprite_Sheet_Backup_55: 8868413439261522638
+      Original_Decorations_Sprite_Sheet_Backup_56: -9144880311440681079
+      Original_Decorations_Sprite_Sheet_Backup_57: 9001638552473172680
+      Original_Decorations_Sprite_Sheet_Backup_58: 8438487215762914246
+      Original_Decorations_Sprite_Sheet_Backup_59: 2627379864608379983
+      Original_Decorations_Sprite_Sheet_Backup_6: -6100103990162539170
+      Original_Decorations_Sprite_Sheet_Backup_60: 4411226607579409988
+      Original_Decorations_Sprite_Sheet_Backup_61: 38310281206238788
+      Original_Decorations_Sprite_Sheet_Backup_62: 5312071617848866012
+      Original_Decorations_Sprite_Sheet_Backup_63: 5278271057711513852
+      Original_Decorations_Sprite_Sheet_Backup_64: 6787557743412121924
+      Original_Decorations_Sprite_Sheet_Backup_65: 400191408253786271
+      Original_Decorations_Sprite_Sheet_Backup_66: 7590419363116105179
+      Original_Decorations_Sprite_Sheet_Backup_67: -581579486756433627
+      Original_Decorations_Sprite_Sheet_Backup_68: -1054535397184124713
+      Original_Decorations_Sprite_Sheet_Backup_69: 7372684595074285200
+      Original_Decorations_Sprite_Sheet_Backup_7: 5706100352699974295
+      Original_Decorations_Sprite_Sheet_Backup_70: 7660559173228393839
+      Original_Decorations_Sprite_Sheet_Backup_71: -4405321528708753301
+      Original_Decorations_Sprite_Sheet_Backup_72: 5097366156851563030
+      Original_Decorations_Sprite_Sheet_Backup_73: 4208183135070514938
+      Original_Decorations_Sprite_Sheet_Backup_74: -470325031319337947
+      Original_Decorations_Sprite_Sheet_Backup_75: 7678042588138823784
+      Original_Decorations_Sprite_Sheet_Backup_76: 92140898958801616
+      Original_Decorations_Sprite_Sheet_Backup_77: 2716240281859079201
+      Original_Decorations_Sprite_Sheet_Backup_78: 4697666415761222537
+      Original_Decorations_Sprite_Sheet_Backup_79: -9080021798173482504
+      Original_Decorations_Sprite_Sheet_Backup_8: 7936392724560535753
+      Original_Decorations_Sprite_Sheet_Backup_80: -3819241627775253895
+      Original_Decorations_Sprite_Sheet_Backup_81: 2896217237292876165
+      Original_Decorations_Sprite_Sheet_Backup_82: -3620683472500560994
+      Original_Decorations_Sprite_Sheet_Backup_83: 7473820859320875177
+      Original_Decorations_Sprite_Sheet_Backup_84: 1909308537641602438
+      Original_Decorations_Sprite_Sheet_Backup_85: 1122118566049444368
+      Original_Decorations_Sprite_Sheet_Backup_9: -7795096210160666901
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

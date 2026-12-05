@@ -1,0 +1,2093 @@
+fileFormatVersion: 2
+guid: 76094c870b9195849bedff8f8cf03a37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8074003063367607617
+    second: Original_Generated_Corruption_Sheet_0
+  - first:
+      213: -7376264486383970404
+    second: Original_Generated_Corruption_Sheet_1
+  - first:
+      213: 7795348479637635350
+    second: Original_Generated_Corruption_Sheet_2
+  - first:
+      213: 327950496490100330
+    second: Original_Generated_Corruption_Sheet_3
+  - first:
+      213: -2524864342755492795
+    second: Original_Generated_Corruption_Sheet_4
+  - first:
+      213: 796135994686062992
+    second: Original_Generated_Corruption_Sheet_5
+  - first:
+      213: 2294719359951877721
+    second: Original_Generated_Corruption_Sheet_6
+  - first:
+      213: 978204568867730473
+    second: Original_Generated_Corruption_Sheet_7
+  - first:
+      213: 4381914619391702909
+    second: Original_Generated_Corruption_Sheet_8
+  - first:
+      213: -1737086367140360915
+    second: Original_Generated_Corruption_Sheet_9
+  - first:
+      213: -6795182066207102127
+    second: Original_Generated_Corruption_Sheet_10
+  - first:
+      213: -1484160259580095265
+    second: Original_Generated_Corruption_Sheet_11
+  - first:
+      213: -3967049584862445950
+    second: Original_Generated_Corruption_Sheet_12
+  - first:
+      213: 8258684167090179644
+    second: Original_Generated_Corruption_Sheet_13
+  - first:
+      213: 8766286122174249563
+    second: Original_Generated_Corruption_Sheet_14
+  - first:
+      213: 5578893568728647434
+    second: Original_Generated_Corruption_Sheet_15
+  - first:
+      213: 8652398585419141617
+    second: Original_Generated_Corruption_Sheet_16
+  - first:
+      213: 7121420205378423490
+    second: Original_Generated_Corruption_Sheet_17
+  - first:
+      213: -1404592205441633751
+    second: Original_Generated_Corruption_Sheet_18
+  - first:
+      213: -4854132538077600529
+    second: Original_Generated_Corruption_Sheet_19
+  - first:
+      213: -3340159229093711999
+    second: Original_Generated_Corruption_Sheet_20
+  - first:
+      213: 4730806554726763947
+    second: Original_Generated_Corruption_Sheet_21
+  - first:
+      213: -6931219236612004593
+    second: Original_Generated_Corruption_Sheet_22
+  - first:
+      213: 826926981475857364
+    second: Original_Generated_Corruption_Sheet_23
+  - first:
+      213: 2576783274076088120
+    second: Original_Generated_Corruption_Sheet_24
+  - first:
+      213: -3143788905622234255
+    second: Original_Generated_Corruption_Sheet_25
+  - first:
+      213: -3733962565498467106
+    second: Original_Generated_Corruption_Sheet_26
+  - first:
+      213: 8873884261159700552
+    second: Original_Generated_Corruption_Sheet_27
+  - first:
+      213: 4800497474225725426
+    second: Original_Generated_Corruption_Sheet_28
+  - first:
+      213: -8860894634147249881
+    second: Original_Generated_Corruption_Sheet_29
+  - first:
+      213: -745058341999826508
+    second: Original_Generated_Corruption_Sheet_30
+  - first:
+      213: -630162326788037151
+    second: Original_Generated_Corruption_Sheet_31
+  - first:
+      213: -925121820733539482
+    second: Original_Generated_Corruption_Sheet_32
+  - first:
+      213: -3641126890331840573
+    second: Original_Generated_Corruption_Sheet_33
+  - first:
+      213: -3191431326272861072
+    second: Original_Generated_Corruption_Sheet_34
+  - first:
+      213: 114505404397106616
+    second: Original_Generated_Corruption_Sheet_35
+  - first:
+      213: -8719967028913812940
+    second: Original_Generated_Corruption_Sheet_36
+  - first:
+      213: -9062341661076201791
+    second: Original_Generated_Corruption_Sheet_37
+  - first:
+      213: -7226177828017677250
+    second: Original_Generated_Corruption_Sheet_38
+  - first:
+      213: 5472890101917941401
+    second: Original_Generated_Corruption_Sheet_39
+  - first:
+      213: 2112593934799169895
+    second: Original_Generated_Corruption_Sheet_40
+  - first:
+      213: -4194845853923711679
+    second: Original_Generated_Corruption_Sheet_41
+  - first:
+      213: -6621473316685777538
+    second: Original_Generated_Corruption_Sheet_42
+  - first:
+      213: -1329616432804210601
+    second: Original_Generated_Corruption_Sheet_43
+  - first:
+      213: 1841827546314850505
+    second: Original_Generated_Corruption_Sheet_44
+  - first:
+      213: -8128950160986741765
+    second: Original_Generated_Corruption_Sheet_45
+  - first:
+      213: 5655894511792941383
+    second: Original_Generated_Corruption_Sheet_46
+  - first:
+      213: 2032093704594929906
+    second: Original_Generated_Corruption_Sheet_47
+  - first:
+      213: 4465165556503742375
+    second: Original_Generated_Corruption_Sheet_48
+  - first:
+      213: -8413987087663554636
+    second: Original_Generated_Corruption_Sheet_49
+  - first:
+      213: 7435300367755149304
+    second: Original_Generated_Corruption_Sheet_50
+  - first:
+      213: 1372037621353283110
+    second: Original_Generated_Corruption_Sheet_51
+  - first:
+      213: -7235511308380310756
+    second: Original_Generated_Corruption_Sheet_52
+  - first:
+      213: 77596527180758852
+    second: Original_Generated_Corruption_Sheet_53
+  - first:
+      213: 3921879570725223986
+    second: Original_Generated_Corruption_Sheet_54
+  - first:
+      213: -4052310285079585118
+    second: Original_Generated_Corruption_Sheet_55
+  - first:
+      213: 6124095041893186248
+    second: Original_Generated_Corruption_Sheet_56
+  - first:
+      213: 8732576980639199950
+    second: Original_Generated_Corruption_Sheet_57
+  - first:
+      213: -4804410896995054732
+    second: Original_Generated_Corruption_Sheet_58
+  - first:
+      213: 2541170528732277321
+    second: Original_Generated_Corruption_Sheet_59
+  - first:
+      213: -2908218643480189717
+    second: Original_Generated_Corruption_Sheet_60
+  - first:
+      213: -4634279841624617879
+    second: Original_Generated_Corruption_Sheet_61
+  - first:
+      213: -898103377225074799
+    second: Original_Generated_Corruption_Sheet_62
+  - first:
+      213: 2960778207767669730
+    second: Original_Generated_Corruption_Sheet_63
+  - first:
+      213: -4779347262418678184
+    second: Original_Generated_Corruption_Sheet_64
+  - first:
+      213: 2746206877846300439
+    second: Original_Generated_Corruption_Sheet_65
+  - first:
+      213: -7815528707688916519
+    second: Original_Generated_Corruption_Sheet_66
+  - first:
+      213: -3836508448088789531
+    second: Original_Generated_Corruption_Sheet_67
+  - first:
+      213: -4864382826892179638
+    second: Original_Generated_Corruption_Sheet_68
+  - first:
+      213: 2629042684999090791
+    second: Original_Generated_Corruption_Sheet_69
+  - first:
+      213: -1441161547921572339
+    second: Original_Generated_Corruption_Sheet_70
+  - first:
+      213: -6915921402448635833
+    second: Original_Generated_Corruption_Sheet_71
+  - first:
+      213: -1885288083166317192
+    second: Original_Generated_Corruption_Sheet_72
+  - first:
+      213: 1193839814339653901
+    second: Original_Generated_Corruption_Sheet_73
+  - first:
+      213: -4279883111978571477
+    second: Original_Generated_Corruption_Sheet_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 421
+        width: 863
+        height: 603
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbade84edf063ff80800000000000000
+      internalID: -8074003063367607617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 819
+        width: 465
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9711cfd78e32a990800000000000000
+      internalID: -7376264486383970404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 815
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611ce250424ae2c60800000000000000
+      internalID: 7795348479637635350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 161
+        width: 582
+        height: 863
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66943f2d3d1d8400800000000000000
+      internalID: 327950496490100330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 839
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c3200f141e5fcd0800000000000000
+      internalID: -2524864342755492795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 611
+        width: 317
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0914a2418717c0b00800000000000000
+      internalID: 796135994686062992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 628
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956b425991b78df10800000000000000
+      internalID: 2294719359951877721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 583
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92476056fd7439d00800000000000000
+      internalID: 978204568867730473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 469
+        width: 273
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77fee44120bfcc30800000000000000
+      internalID: 4381914619391702909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 463
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dcc6e0721a4e7e0800000000000000
+      internalID: -1737086367140360915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 471
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bee97c9e9a2b1a0800000000000000
+      internalID: -6795182066207102127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 487
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd41af97b14376be0800000000000000
+      internalID: -1484160259580095265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 471
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28eb9efbb6532f8c0800000000000000
+      internalID: -3967049584862445950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 454
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e8d8b5e7dbc9270800000000000000
+      internalID: 8258684167090179644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 463
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5af1a748ca18a970800000000000000
+      internalID: 8766286122174249563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 469
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0748cb74263c6d40800000000000000
+      internalID: 5578893568728647434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 453
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1100bcbae731870800000000000000
+      internalID: 8652398585419141617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 453
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2caced522fd54d260800000000000000
+      internalID: 7121420205378423490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 193
+        width: 281
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9227e5cb4d2e18ce0800000000000000
+      internalID: -1404592205441633751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 241
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe42837cc28a2acb0800000000000000
+      internalID: -4854132538077600529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f60a8c0ee55a1d0800000000000000
+      internalID: -3340159229093711999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 19
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad04932f7337a140800000000000000
+      internalID: 4730806554726763947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 141
+        width: 124
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f052365d3dc5fcf90800000000000000
+      internalID: -6931219236612004593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 209
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3fd0a55b5d97b00800000000000000
+      internalID: 826926981475857364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 29
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83729724cb292c320800000000000000
+      internalID: 2576783274076088120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 343
+        width: 211
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b929795a40f54d0800000000000000
+      internalID: -3143788905622234255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 35
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc8bde74dc4e2cc0800000000000000
+      internalID: -3733962565498467106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 115
+        width: 200
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8488a5c38be562b70800000000000000
+      internalID: 8873884261159700552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 353
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff5268c40bce9240800000000000000
+      internalID: 4800497474225725426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 357
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7210d7bf647c70580800000000000000
+      internalID: -8860894634147249881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 81
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9a82ca26509a5f0800000000000000
+      internalID: -745058341999826508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 0
+        width: 143
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e527f8d3b63147f0800000000000000
+      internalID: -630162326788037151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 253
+        width: 117
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bf6350b9e4923f0800000000000000
+      internalID: -925121820733539482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 110
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfd5af726e187dc0800000000000000
+      internalID: -3641126890331840573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 273
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cc3702e12c5b3d0800000000000000
+      internalID: -3191431326272861072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 352
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5b3f10f0ec69100800000000000000
+      internalID: 114505404397106616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 21
+        width: 247
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a497400347cf680800000000000000
+      internalID: -8719967028913812940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 193
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce545a06481c3280800000000000000
+      internalID: -9062341661076201791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 311
+        width: 195
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cd3352d8577bb90800000000000000
+      internalID: -7226177828017677250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ef1931d8c93fb40800000000000000
+      internalID: 5472890101917941401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769695e9df0715d10800000000000000
+      internalID: 2112593934799169895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 124
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1456b5dcbe9e8c5c0800000000000000
+      internalID: -4194845853923711679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 243
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75773db91dcb14a0800000000000000
+      internalID: -6621473316685777538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 9
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758de2326e04c8de0800000000000000
+      internalID: -1329616432804210601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 252
+        width: 73
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c040ab156c7f8910800000000000000
+      internalID: 1841827546314850505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 375
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3e789c5ea203f80800000000000000
+      internalID: -8128950160986741765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 15
+        width: 255
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749ef7e9716cd7e40800000000000000
+      internalID: 5655894511792941383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 152
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f830b43572733c10800000000000000
+      internalID: 2032093704594929906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 85
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a707ba8a6477fd30800000000000000
+      internalID: 4465165556503742375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 149
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf171fa2538b3b80800000000000000
+      internalID: -8413987087663554636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 331
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff70626a4e7f2760800000000000000
+      internalID: 7435300367755149304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 126
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62efb3f72f47a0310800000000000000
+      internalID: 1372037621353283110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 305
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c137ba7eccc469b90800000000000000
+      internalID: -7235511308380310756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 107
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fb96e51ada31100800000000000000
+      internalID: 77596527180758852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 0
+        width: 125
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e30f8c0b05d6630800000000000000
+      internalID: 3921879570725223986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 249
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae5b2a044d43c7c0800000000000000
+      internalID: -4052310285079585118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 338
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca36c66ef72df450800000000000000
+      internalID: 6124095041893186248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 335
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2b0c82f78503970800000000000000
+      internalID: 8732576980639199950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 232
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b08997ebd435db0800000000000000
+      internalID: -4804410896995054732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 81
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a67c6d12d044320800000000000000
+      internalID: 2541170528732277321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4e13a5d8ee3a7d0800000000000000
+      internalID: -2908218643480189717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 281
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c063a990bbfafb0800000000000000
+      internalID: -4634279841624617879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 125
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197bbec9cbb4983f0800000000000000
+      internalID: -898103377225074799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 0
+        width: 275
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eba5b4d71cc61920800000000000000
+      internalID: 2960778207767669730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 245
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e8c45acf85cadb0800000000000000
+      internalID: -4779347262418678184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 129
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71763c9fa9c7c1620800000000000000
+      internalID: 2746206877846300439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 71
+        width: 249
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9955e7c0aa98390800000000000000
+      internalID: -7815528707688916519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 35
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ede1e5a4ebf1cac0800000000000000
+      internalID: -3836508448088789531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 109
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47c49f679d3e7cb0800000000000000
+      internalID: -4864382826892179638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 19
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762c5ba846c3c7420800000000000000
+      internalID: 2629042684999090791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 63
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ebe203537fffbe0800000000000000
+      internalID: -1441161547921572339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 77
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74817886026b500a0800000000000000
+      internalID: -6915921402448635833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 23
+        width: 73
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875389f1a7c16d5e0800000000000000
+      internalID: -1885288083166317192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 205
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01fe646cfe519010800000000000000
+      internalID: 1193839814339653901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original_Generated_Corruption_Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 205
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29e2564cfcca94c0800000000000000
+      internalID: -4279883111978571477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Original_Generated_Corruption_Sheet_0: -8074003063367607617
+      Original_Generated_Corruption_Sheet_1: -7376264486383970404
+      Original_Generated_Corruption_Sheet_10: -6795182066207102127
+      Original_Generated_Corruption_Sheet_11: -1484160259580095265
+      Original_Generated_Corruption_Sheet_12: -3967049584862445950
+      Original_Generated_Corruption_Sheet_13: 8258684167090179644
+      Original_Generated_Corruption_Sheet_14: 8766286122174249563
+      Original_Generated_Corruption_Sheet_15: 5578893568728647434
+      Original_Generated_Corruption_Sheet_16: 8652398585419141617
+      Original_Generated_Corruption_Sheet_17: 7121420205378423490
+      Original_Generated_Corruption_Sheet_18: -1404592205441633751
+      Original_Generated_Corruption_Sheet_19: -4854132538077600529
+      Original_Generated_Corruption_Sheet_2: 7795348479637635350
+      Original_Generated_Corruption_Sheet_20: -3340159229093711999
+      Original_Generated_Corruption_Sheet_21: 4730806554726763947
+      Original_Generated_Corruption_Sheet_22: -6931219236612004593
+      Original_Generated_Corruption_Sheet_23: 826926981475857364
+      Original_Generated_Corruption_Sheet_24: 2576783274076088120
+      Original_Generated_Corruption_Sheet_25: -3143788905622234255
+      Original_Generated_Corruption_Sheet_26: -3733962565498467106
+      Original_Generated_Corruption_Sheet_27: 8873884261159700552
+      Original_Generated_Corruption_Sheet_28: 4800497474225725426
+      Original_Generated_Corruption_Sheet_29: -8860894634147249881
+      Original_Generated_Corruption_Sheet_3: 327950496490100330
+      Original_Generated_Corruption_Sheet_30: -745058341999826508
+      Original_Generated_Corruption_Sheet_31: -630162326788037151
+      Original_Generated_Corruption_Sheet_32: -925121820733539482
+      Original_Generated_Corruption_Sheet_33: -3641126890331840573
+      Original_Generated_Corruption_Sheet_34: -3191431326272861072
+      Original_Generated_Corruption_Sheet_35: 114505404397106616
+      Original_Generated_Corruption_Sheet_36: -8719967028913812940
+      Original_Generated_Corruption_Sheet_37: -9062341661076201791
+      Original_Generated_Corruption_Sheet_38: -7226177828017677250
+      Original_Generated_Corruption_Sheet_39: 5472890101917941401
+      Original_Generated_Corruption_Sheet_4: -2524864342755492795
+      Original_Generated_Corruption_Sheet_40: 2112593934799169895
+      Original_Generated_Corruption_Sheet_41: -4194845853923711679
+      Original_Generated_Corruption_Sheet_42: -6621473316685777538
+      Original_Generated_Corruption_Sheet_43: -1329616432804210601
+      Original_Generated_Corruption_Sheet_44: 1841827546314850505
+      Original_Generated_Corruption_Sheet_45: -8128950160986741765
+      Original_Generated_Corruption_Sheet_46: 5655894511792941383
+      Original_Generated_Corruption_Sheet_47: 2032093704594929906
+      Original_Generated_Corruption_Sheet_48: 4465165556503742375
+      Original_Generated_Corruption_Sheet_49: -8413987087663554636
+      Original_Generated_Corruption_Sheet_5: 796135994686062992
+      Original_Generated_Corruption_Sheet_50: 7435300367755149304
+      Original_Generated_Corruption_Sheet_51: 1372037621353283110
+      Original_Generated_Corruption_Sheet_52: -7235511308380310756
+      Original_Generated_Corruption_Sheet_53: 77596527180758852
+      Original_Generated_Corruption_Sheet_54: 3921879570725223986
+      Original_Generated_Corruption_Sheet_55: -4052310285079585118
+      Original_Generated_Corruption_Sheet_56: 6124095041893186248
+      Original_Generated_Corruption_Sheet_57: 8732576980639199950
+      Original_Generated_Corruption_Sheet_58: -4804410896995054732
+      Original_Generated_Corruption_Sheet_59: 2541170528732277321
+      Original_Generated_Corruption_Sheet_6: 2294719359951877721
+      Original_Generated_Corruption_Sheet_60: -2908218643480189717
+      Original_Generated_Corruption_Sheet_61: -4634279841624617879
+      Original_Generated_Corruption_Sheet_62: -898103377225074799
+      Original_Generated_Corruption_Sheet_63: 2960778207767669730
+      Original_Generated_Corruption_Sheet_64: -4779347262418678184
+      Original_Generated_Corruption_Sheet_65: 2746206877846300439
+      Original_Generated_Corruption_Sheet_66: -7815528707688916519
+      Original_Generated_Corruption_Sheet_67: -3836508448088789531
+      Original_Generated_Corruption_Sheet_68: -4864382826892179638
+      Original_Generated_Corruption_Sheet_69: 2629042684999090791
+      Original_Generated_Corruption_Sheet_7: 978204568867730473
+      Original_Generated_Corruption_Sheet_70: -1441161547921572339
+      Original_Generated_Corruption_Sheet_71: -6915921402448635833
+      Original_Generated_Corruption_Sheet_72: -1885288083166317192
+      Original_Generated_Corruption_Sheet_73: 1193839814339653901
+      Original_Generated_Corruption_Sheet_74: -4279883111978571477
+      Original_Generated_Corruption_Sheet_8: 4381914619391702909
+      Original_Generated_Corruption_Sheet_9: -1737086367140360915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
